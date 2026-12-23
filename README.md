@@ -2,7 +2,7 @@
 
 **Open-source analytics platform that's 10x cheaper than Mixpanel**
 
-A production-ready SaaS analytics platform with event tracking, real-time dashboards, billing integration, and data export. Built for developers who want powerful analytics without the enterprise price tag.
+A SaaS analytics platform in development with event tracking, real-time dashboards, billing integration, and data export. Built for developers who want powerful analytics without the enterprise price tag.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
